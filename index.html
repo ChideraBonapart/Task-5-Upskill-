@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task 5</title>
+  
+</head>
+
+<body>
+  <h1 style="text-align: center;">JavaScript Beginners Quiz</h1>  
+  
+  <script>
+    "use strict";
+
+    let replay;
+    do {
+      const questions = [
+        {
+          question:
+            "1. What symbol represents logical OR in JavaScript?",
+          answer: "||",
+        },
+        {
+          question: "2. ‘undefined` is a primitive data type. True or False?",
+          answer: "False",
+        },
+        {
+          question: "3. Which operator adds two values?",
+          answer: "+",
+        },
+        {
+          question: "4.  What data type is '123'?",
+          answer: "number",
+        },
+        {
+          question: "5. ‘For` loop can be used to iterate over object properties. True or False?",
+          answer: "True",
+        },
+      ];
+
+      let score = 0;
+      let userInput;
+
+      //The 'For’ Loop to load the next questions
+      for (let i = 0; i < questions.length; i++) {
+        userInput = prompt(questions[i].question);
+
+        if (
+          userInput &&
+          userInput.toLowerCase() === questions[i].answer.toLowerCase()
+        ) {
+          alert("Correct");
+          score++;
+        } else {
+          alert("Wrong answer");
+        }
+      }
+
+      //To Show the score
+      alert("You got " + score + " out of " + questions.length + " correct");
+
+      console.log("You got " + score + " out of " + questions.length + " correct");
+
+      //Telling it to play again
+      replay = confirm("Do you want to play again?");
+
+      if (replay) {
+        console.log("new game loading...");
+      }
+    } while (replay);
+    {
+      console.log("Sad to see you go");
+    }
+
+    
+  </script>
+</body>
+
+</html>
